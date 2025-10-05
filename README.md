@@ -41,8 +41,7 @@ We are currently working on the core feature including  appointment scheduling.
 
 ```bash
 # Clone the repository
-git clone https://github.com/vaibhav-0310/pawvaidya.git
-cd pawvaidya
+git clone 
 
 # Install server dependencies
 cd server
@@ -98,13 +97,10 @@ npm start
 
 
 
-## 🏗️ Built with ❤️ by Vaibhav Bhargav
+## 🏗️ Built with ❤️ by Shubham Gupta
 
-Hi, I'm **Vaibhav Bhargav** — a full-stack developer passionate about solving real-world problems with scalable software. PawVaidya is one of my pet (literally!) projects aimed at blending my love for animals and technology.
+Hi, I'm **Shubham Gupta** — a full-stack developer passionate about solving real-world problems with scalable software. PawVaidya is one of my pet (literally!) projects aimed at blending my love for animals and technology.
 
-- 🔗 [Portfolio](https://vaibhav-taupe.vercel.app/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/vaibhav-bhargav-208470252/)
-- 💻 [GitHub](https://github.com/vaibhav-0310)
-- 📧 [Email](mailto:vaibhavbhargav03@gmail.com)
+
 
 > Feedback, collaborations, or suggestions? I’d love to hear from you!
