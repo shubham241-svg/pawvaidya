@@ -1,4 +1,4 @@
-# 🐾 PawVaidya
+# 🐾 Bites
 
 **PawVaidya** is a veterinary healthcare management system designed to streamline the care, treatment, and tracking of pets and animals. Built with love for animals and passion for technology, this platform aims to assist pet owners and vets by providing a centralized platform for appointments, medical history, prescriptions, and more.
 
