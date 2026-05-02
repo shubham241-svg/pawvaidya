@@ -1,8 +1,8 @@
-# 🐾 Bites
+# 🐾 PawVaidya
 
-**Bites** is a veterinary healthcare management system designed to streamline the care, treatment, and tracking of pets and animals. Built with love for animals and passion for technology, this platform aims to assist pet owners and vets by providing a centralized platform for appointments, medical history, prescriptions, and more.
+**PawVaidya** is a veterinary healthcare management system designed to streamline the care, treatment, and tracking of pets and animals. Built with love for animals and passion for technology, this platform aims to assist pet owners and vets by providing a centralized platform for appointments, medical history, prescriptions, and more.
 
-> ⚠️ **Note**: Bites is currently in active development. Contributions, suggestions, and feedback are welcome!
+> ⚠️ **Note**: PawVaidya is currently in active development. Contributions, suggestions, and feedback are welcome!
 
 ---
 
@@ -99,7 +99,7 @@ npm start
 
 ## 🏗️ Built with ❤️ by Shubham Gupta
 
-Hi, I'm **Shubham Gupta** — a full-stack developer passionate about solving real-world problems with scalable software. Bites is one of my pet (literally!) projects aimed at blending my love for animals and technology.
+Hi, I'm **Shubham Gupta** — a full-stack developer passionate about solving real-world problems with scalable software. PawVaidya is one of my pet (literally!) projects aimed at blending my love for animals and technology.
 
 
 
